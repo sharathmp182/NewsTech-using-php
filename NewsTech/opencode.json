@@ -1,0 +1,21 @@
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "nvidia-nim/nemotron-lightning",
+  "provider": {
+    "nvidia-nim": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NVIDIA NIM",
+      "options": {
+        "baseURL": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "{env:NVIDIA_API_KEY}"
+      },
+      "models": {
+        "nemotron-lightning": {
+          "name": "Nemotron 3.5 Lightning",
+          "tool_call": true
+        }
+      }
+    }
+  }
+}
